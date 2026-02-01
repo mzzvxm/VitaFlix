@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "name": "VitaSDK",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/src/cjson",
+        "${workspaceFolder}",
+        "${env:VITASDK}/arm-vita-eabi/include",
+        "${env:VITASDK}/arm-vita-eabi/include/psp2",
+        "${env:VITASDK}/arm-vita-eabi/include/psp2/kernel"
+      ],
+      "defines": [
+        "__VITA__",
+        "__PSP2__"
+      ],
+      "compilerPath": "${env:VITASDK}/bin/arm-vita-eabi-g++",
+      "cStandard": "c11",
+      "cppStandard": "gnu++17",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}
